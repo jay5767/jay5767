@@ -45,7 +45,6 @@ engineering_focus:
 | **Multimodal Attendance & Engagement Agent** | Privacy-preserving, 100% offline AI classroom attendance & engagement system (`Python`, `OpenCV`, `MediaPipe`, `InsightFace`, `ONNX`, `Ollama`) | [Repo](https://github.com/jay5767/multimodal-attendence-agent-by-AshutoshPandey) · [Live](https://multimodal-attendence-agent-by-ashu.vercel.app/) |
 | **RAGNAROK — The Realm of Rivals** | Instant multiplayer browser platform with 9 real-time party games & room codes (`React`, `TypeScript`, `Socket.IO`, `Express`, `Playwright`) | [Repo](https://github.com/jay5767/ragnarok-the-realm-of-rivals) · [Live](https://ragnarok-jay.onrender.com/) |
 | **OmniVision AI — Vision Studio** | Client-side, zero-latency studio running 8 MediaPipe vision pipelines on WebGL/WASM (`React 18`, `TypeScript`, `MediaPipe Tasks Vision`) | [Repo](https://github.com/jay5767/vision-detection-studio) · [Live](https://vision-detection-studio.vercel.app) |
-| **NetSage AI** | Applied AI + deterministic rule checks for 32 Cisco Packet Tracer fault scenarios with human-in-the-loop review (`TypeScript`, `React`) | [Repo](https://github.com/jay5767/netstage-ai) · [Live](https://netstage-ai-chi.vercel.app) |
 | **Developer Portfolio** | Personal engineering & AI/ML portfolio (`TypeScript`, `React`, `Tailwind CSS`) | [Repo](https://github.com/jay5767/ashutosh-portfolio) |
 
 ---
