@@ -72,10 +72,4 @@ engineering_focus:
   <img src="https://streak-stats.demolab.com/?user=jay5767&theme=tokyonight&hide_border=true&background=0D1117&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" alt="GitHub Streak" />
 </a>
 
-<br />
-
-<a href="https://github.com/jay5767">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jay5767&bg_color=0D1117&color=A855F7&line=A855F7&point=FFFFFF&area=true&hide_border=true" alt="Contribution Activity Graph" />
-</a>
-
 </div>
