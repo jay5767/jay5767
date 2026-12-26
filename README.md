@@ -68,7 +68,14 @@ engineering_focus:
 
 <br />
 
-<img src="https://github-readme-stats.vercel.app/api?username=jay5767&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=A855F7" alt="GitHub Stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jay5767&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7" alt="Top Languages" height="165" />
+<a href="https://github.com/jay5767">
+  <img src="https://streak-stats.demolab.com/?user=jay5767&theme=tokyonight&hide_border=true&background=0D1117&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" alt="GitHub Streak" />
+</a>
+
+<br />
+
+<a href="https://github.com/jay5767">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jay5767&bg_color=0D1117&color=A855F7&line=A855F7&point=FFFFFF&area=true&hide_border=true" alt="Contribution Activity Graph" />
+</a>
 
 </div>
